@@ -16,6 +16,15 @@
       <link>https://shomitgoel-cell.github.io/Briefing/</link>
     </image>
     <item>
+      <title>Briefing for 2026-12-16</title>
+      <description>Automated headline digest.</description>
+      <guid isPermaLink="false">https://shomitgoel-cell.github.io/Briefing/episodes/2026-12-16.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 10:04:14 +0000</pubDate>
+      <enclosure url="https://shomitgoel-cell.github.io/Briefing/episodes/2026-12-16.mp3" length="1111148" type="audio/mpeg" />
+      <itunes:duration>01:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing for 2026-12-14</title>
       <description>Automated headline digest.</description>
       <guid isPermaLink="false">https://shomitgoel-cell.github.io/Briefing/episodes/2026-12-14.mp3</guid>
@@ -130,15 +139,6 @@
       <pubDate>Fri, 27 Nov 2026 04:45:05 +0000</pubDate>
       <enclosure url="https://shomitgoel-cell.github.io/Briefing/episodes/2026-11-27.mp3" length="1123532" type="audio/mpeg" />
       <itunes:duration>01:33</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Briefing for 2026-11-26</title>
-      <description>Automated headline digest.</description>
-      <guid isPermaLink="false">https://shomitgoel-cell.github.io/Briefing/episodes/2026-11-26.mp3</guid>
-      <pubDate>Thu, 26 Nov 2026 04:41:07 +0000</pubDate>
-      <enclosure url="https://shomitgoel-cell.github.io/Briefing/episodes/2026-11-26.mp3" length="1006028" type="audio/mpeg" />
-      <itunes:duration>01:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
